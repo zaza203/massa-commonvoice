@@ -1,0 +1,7 @@
+{
+  "name": "Massa - Francais CommonVoice",
+  "description": "A community-driven platform inspired by Mozilla Common Voice for collecting diverse dialectal audio datasets based on French source texts. Users can record sentences in their native dialects to help train inclusive AI models.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
